@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Travel Gallery</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    /* Landing Section */
+    #landing {
+      background: url('images/travel-landing.jpg') center/cover no-repeat;
+      height: 70vh;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    #landing h1 {
+      font-size: 3rem;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+    }
+    /* Gallery Images */
+    #gallery .card img {
+      height: 200px;
+      object-fit: cover;
+      transition: transform 0.3s;
+    }
+    #gallery .card:hover img {
+      transform: scale(1.05);
+    }
+    /* Footer */
+    footer {
+      background: #222;
+      color: white;
+      padding: 20px 0;
+    }
+    footer a {
+      color: #f8f9fa;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Header / Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="./index.html">Aventra</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#landing">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="./about.html">About</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Landing Section -->
+<section id="landing" style="background-repeat: no-repeat;background-size: cover;background-image: url('https://cdn.wallpapersafari.com/84/35/l85BYI.jpg');">
+  <div class="container" style="background-color: #9491917c;width: 700px;">
+    <h1>Explore the World with Me</h1>
+    <p>Thailand, Spain, Austria, Vietnam, Italy, Jaipur, Agra, New Zealand, Germany, Croatia, Czech</p>
+  </div>
+</section>
+
+<!-- Gallery Section -->
+<section id="gallery" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5">My Travel Gallery</h2>
+    <div class="row g-4">
+      
+      <!-- Gallery Card Template -->
+      <div class="col-md-4">
+        <div class="card h-100 rounded-0">
+          <img src="https://img.freepik.com/free-photo/landmark-pagoda-doi-inthanon-national-park-chiang-mai-thailand_335224-779.jpg?semt=ais_hybrid&w=740&q=80" class="card-img-top" alt="Thailand">
+          <div class="card-body">
+            <h5 class="card-title">Thailand</h5>
+            <p class="card-text">Beaches, temples, and street markets – a vibrant adventure awaits!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 rounded-0">
+          <img src="https://www.tripsavvy.com/thmb/DV4YcOy0xT9kcDamIS1jOBOWsMg=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-900638830-42f0d6d3d7074f11af480cec720a909c.jpeg" class="card-img-top" alt="Spain">
+          <div class="card-body">
+            <h5 class="card-title">Spain</h5>
+            <p class="card-text">From Barcelona’s architecture to Seville’s flamenco culture.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 rounded-0">
+          <img src="https://media.cnn.com/api/v1/images/stellar/prod/190508160346-most-beautiful-places-in-austria-hallstatt.jpg?q=w_1600,h_900,x_0,y_0,c_fill" class="card-img-top" alt="Austria">
+          <div class="card-body">
+            <h5 class="card-title">Austria</h5>
+            <p class="card-text">Alpine landscapes and classical music cities in perfect harmony.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 rounded-0">
+          <img src="https://imgcdn.flamingotravels.co.in/Images/Country/vietnam-best-time-to-visit.jpg" class="card-img-top" alt="Vietnam">
+          <div class="card-body">
+            <h5 class="card-title">Vietnam</h5>
+            <p class="card-text">Bustling streets, serene landscapes, and flavorful cuisine.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 rounded-0">
+          <img src="https://www.danflyingsolo.com/wp-content/uploads/2016/10/ITALYGUIDE1.jpg" class="card-img-top" alt="Italy">
+          <div class="card-body">
+            <h5 class="card-title">Italy</h5>
+            <p class="card-text">Historic cities, art, and mouthwatering pasta and pizza.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 rounded-0">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn_P4tDvjGw5TpT60aXtQ14n5c9iptP2i8Cw&s" class="card-img-top" alt="Jaipur">
+          <div class="card-body">
+            <h5 class="card-title">Jaipur</h5>
+            <p class="card-text">The Pink City’s palaces, forts, and royal heritage.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 rounded-0">
+          <img src="https://s7ap1.scene7.com/is/image/incredibleindia/agra-fort-agra-uttar%20pradesh-4-attr-hero?qlt=82&ts=1726650408991" class="card-img-top" alt="Agra">
+          <div class="card-body">
+            <h5 class="card-title">Agra</h5>
+            <p class="card-text">Home of the iconic Taj Mahal and Mughal architecture.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 rounded-0">
+          <img src="https://www.holidify.com/images/bgImages/AUCKLAND.jpg" class="card-img-top" alt="New Zealand">
+          <div class="card-body">
+            <h5 class="card-title">New Zealand</h5>
+            <p class="card-text">Mountains, lakes, and nature adventures that take your breath away.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 rounded-0">
+          <img src="https://media.assettype.com/outlooktraveller%2F2025-09-26%2F7xdpj3fc%2FGermany?w=480&auto=format%2Ccompress&fit=max" class="card-img-top" alt="Germany">
+          <div class="card-body">
+            <h5 class="card-title">Germany</h5>
+            <p class="card-text">Castles, history, and scenic towns along the Rhine River.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 rounded-0">
+          <img src="https://www.holidify.com/images/bgImages/CROATIA.jpg" class="card-img-top" alt="Croatia">
+          <div class="card-body">
+            <h5 class="card-title">Croatia</h5>
+            <p class="card-text">Adriatic coastlines, historic towns, and crystal-clear waters.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 rounded-0">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt0Bxt6PnEabpwRoP8FrY5HlzWmXrxhxcSUg&s" alt="Czech">
+          <div class="card-body">
+            <h5 class="card-title">Czech Republic</h5>
+            <p class="card-text">Prague’s charm, castles, and cobblestone streets.</p>
+          </div>
+        </div>
+      </div>
+       <div class="col-md-4">
+        <div class="card h-100 rounded-0">
+          <img src="https://i.natgeofe.com/k/42e832f5-fd48-43ff-b338-091bdf4048ca/india-tajmahal.jpg?wp=1&w=1084.125&h=609"  alt="Thailand">
+          <div class="card-body">
+            <h5 class="card-title">India</h5>
+            <p class="card-text">Temples, forts, and tales as old as time.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center">
+  <div class="container">
+    <p>&copy; 2025 TravelBlog. All Rights Reserved.</p>
+    <p>Follow me on 
+      <a href="#">Instagram</a> | 
+      <a href="#">Facebook</a> | 
+      <a href="#">Twitter</a>
+    </p>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
